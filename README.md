@@ -4,7 +4,7 @@ API RESTful desenvolvida para o sistema de gestão de rifas "Rifa-Hub". Esta API
 ## Tecnologias Utilizadas
 
 - Java 21
-- Spring Boot 3.5.6
+- Spring Boot 4.2.0
 - Lombok
 - Maven
 - PostgreSQL
